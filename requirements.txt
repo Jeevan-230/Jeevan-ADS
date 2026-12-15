@@ -1,0 +1,11 @@
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+rank_bm25>=0.2.2
+matplotlib>=3.7
+# Lets pandas read the RealMedQA JSON straight from the Hugging Face Hub (hf:// paths)
+huggingface_hub>=0.20
+fsspec>=2023.6
+# Optional (only for the notebook and the optional Claude-backed generator):
+# jupyter
+# anthropic
